@@ -1,0 +1,200 @@
+{
+  "Format": "2.4.0",
+  "Changes": [
+    {
+      "LogName": "Load Custom Object Texture",
+      "Action": "Load",
+      "Target": "Mods/Glenda.EcosDaAmazonia/Objects",
+      "FromFile": "assets/objects/amazonia_objects.png"
+    },
+    {
+      "LogName": "Load Custom Crops Texture",
+      "Action": "Load",
+      "Target": "Mods/Glenda.EcosDaAmazonia/Crops",
+      "FromFile": "assets/crops/amazonia_crops.png"
+    },
+    {
+      "LogName": "Load Custom Monster Textures",
+      "Action": "Load",
+      "Target": "Mods/Glenda.EcosDaAmazonia/Monsters/BesouroHercules, Mods/Glenda.EcosDaAmazonia/Monsters/AranhaNevoa, Mods/Glenda.EcosDaAmazonia/Monsters/EspiritoBoitata, Mods/Glenda.EcosDaAmazonia/Monsters/PiranhaIgapo, Mods/Glenda.EcosDaAmazonia/Monsters/SapoFlecha",
+      "FromFile": "assets/monsters/{{TargetWithoutPath}}.png"
+    },
+    {
+      "LogName": "Load Custom Maps",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_VilaIgarape",
+      "FromFile": "assets/maps/VilaIgarape.tmx"
+    },
+    {
+      "LogName": "Load Mini Museu Map",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_MiniMuseu",
+      "FromFile": "assets/maps/CasaDaMemoria.tmx"
+    },
+    {
+      "LogName": "Load Floresta da Samaúma Map",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_Floresta",
+      "FromFile": "assets/maps/FlorestaDaSamauma.tmx"
+    },
+    {
+      "LogName": "Load NPC House Maps",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_CasaIara",
+      "FromFile": "assets/maps/CasaIara.tmx"
+    },
+    {
+      "LogName": "Load Casa Cauã Map",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_CasaCaua",
+      "FromFile": "assets/maps/CasaCaua.tmx"
+    },
+    {
+      "LogName": "Load Casa Tainá Map",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_CasaTaina",
+      "FromFile": "assets/maps/CasaTaina.tmx"
+    },
+    {
+      "LogName": "Load Casa Mestre Benedito Map",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_CasaBenedito",
+      "FromFile": "assets/maps/CasaBenedito.tmx"
+    },
+    {
+      "LogName": "Load Casa Dona Jurema Map",
+      "Action": "Load",
+      "Target": "Maps/Glenda.EcosDaAmazonia_CasaJurema",
+      "FromFile": "assets/maps/CasaJurema.tmx"
+    },
+    {
+      "LogName": "Load NPC Portraits",
+      "Action": "Load",
+      "Target": "Portraits/Glenda.EcosDaAmazonia_Iara",
+      "FromFile": "assets/portraits/Iara.png"
+    },
+    {
+      "LogName": "Load Cauã Portrait",
+      "Action": "Load",
+      "Target": "Portraits/Glenda.EcosDaAmazonia_Caua",
+      "FromFile": "assets/portraits/Caua.png"
+    },
+    {
+      "LogName": "Load Tainá Portrait",
+      "Action": "Load",
+      "Target": "Portraits/Glenda.EcosDaAmazonia_Taina",
+      "FromFile": "assets/portraits/Taina.png"
+    },
+    {
+      "LogName": "Load Mestre Benedito Portrait",
+      "Action": "Load",
+      "Target": "Portraits/Glenda.EcosDaAmazonia_Benedito",
+      "FromFile": "assets/portraits/Benedito.png"
+    },
+    {
+      "LogName": "Load Dona Jurema Portrait",
+      "Action": "Load",
+      "Target": "Portraits/Glenda.EcosDaAmazonia_Jurema",
+      "FromFile": "assets/portraits/Jurema.png"
+    },
+    {
+      "LogName": "Load NPC Sprites",
+      "Action": "Load",
+      "Target": "Characters/Glenda.EcosDaAmazonia_Iara",
+      "FromFile": "assets/characters/Iara.png"
+    },
+    {
+      "LogName": "Load Cauã Sprite",
+      "Action": "Load",
+      "Target": "Characters/Glenda.EcosDaAmazonia_Caua",
+      "FromFile": "assets/characters/Caua.png"
+    },
+    {
+      "LogName": "Load Tainá Sprite",
+      "Action": "Load",
+      "Target": "Characters/Glenda.EcosDaAmazonia_Taina",
+      "FromFile": "assets/characters/Taina.png"
+    },
+    {
+      "LogName": "Load Mestre Benedito Sprite",
+      "Action": "Load",
+      "Target": "Characters/Glenda.EcosDaAmazonia_Benedito",
+      "FromFile": "assets/characters/Benedito.png"
+    },
+    {
+      "LogName": "Load Dona Jurema Sprite",
+      "Action": "Load",
+      "Target": "Characters/Glenda.EcosDaAmazonia_Jurema",
+      "FromFile": "assets/characters/Jurema.png"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/locations.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/objects.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/crops.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/fish.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/recipes.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/shops.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/quests.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/mail.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/characters.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/gifts.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/schedules.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/dialogues_npcs.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/dialogues_vanilla.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/events.json"
+    }
+  ],
+  "DynamicTokens": [
+    {
+      "Name": "LangFolder",
+      "Value": "en"
+    },
+    {
+      "Name": "LangFolder",
+      "Value": "pt",
+      "When": {
+        "Language": "pt"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# .NET / Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.zip
+*.log
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local reference materials & agent tooling (never commit to public mod repo)
+.agents/
+AI-SQUAD-SDD-ANTIGRAVITY.md
+CANDIDATE-NOTICE.md
+RELEASE-STATUS.md
+Modificações_Guia do Modder_Começando - Stardew Valley Wiki.html
+npcs/
+nexus-banner.jpg
+.DS_Store
+Thumbs.db

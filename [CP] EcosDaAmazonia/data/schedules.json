@@ -1,0 +1,34 @@
+{
+  "Changes": [
+    {
+      "LogName": "Schedule for Iara (Curator at Casa da Memória)",
+      "Action": "Load",
+      "Target": "Characters/schedules/Glenda.EcosDaAmazonia_Iara",
+      "FromFile": "data/schedules/Iara.json"
+    },
+    {
+      "LogName": "Schedule for Cauã (Forest Guide)",
+      "Action": "Load",
+      "Target": "Characters/schedules/Glenda.EcosDaAmazonia_Caua",
+      "FromFile": "data/schedules/Caua.json"
+    },
+    {
+      "LogName": "Schedule for Tainá (Artisan & Shopkeeper)",
+      "Action": "Load",
+      "Target": "Characters/schedules/Glenda.EcosDaAmazonia_Taina",
+      "FromFile": "data/schedules/Taina.json"
+    },
+    {
+      "LogName": "Schedule for Mestre Benedito (Boatman)",
+      "Action": "Load",
+      "Target": "Characters/schedules/Glenda.EcosDaAmazonia_Benedito",
+      "FromFile": "data/schedules/Benedito.json"
+    },
+    {
+      "LogName": "Schedule for Dona Jurema (Herbalist)",
+      "Action": "Load",
+      "Target": "Characters/schedules/Glenda.EcosDaAmazonia_Jurema",
+      "FromFile": "data/schedules/Jurema.json"
+    }
+  ]
+}

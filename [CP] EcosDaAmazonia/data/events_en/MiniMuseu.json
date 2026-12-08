@@ -1,0 +1,3 @@
+{
+  "Glenda.EcosDaAmazonia_EventIaraDemetrius/f Glenda.EcosDaAmazonia_Iara 500/t 900 1800": "libraryTheme/9 8/farmer 9 11 0 Glenda.EcosDaAmazonia_Iara 8 7 1 Demetrius 10 7 3/skippable/pause 400/move farmer 0 -2 0/speak Demetrius \"Remarkable, Iara! The biodiversity of Samaúma Forest surpasses anything I've ever logged in the valley!\"/speak Glenda.EcosDaAmazonia_Iara \"And best of all, Demetrius, @ has been helping us preserve every single specimen right here in Casa da Memória!$h\"/speak Demetrius \"Keep up the great work, @. Completing this collection will be a landmark for science and culture across the whole region!$h\"/speak Glenda.EcosDaAmazonia_Iara \"Thank you for believing in our dream, @... it means so much to me.$l\"/pause 400/end"
+}

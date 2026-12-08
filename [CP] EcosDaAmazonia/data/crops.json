@@ -1,0 +1,51 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Amazonian Crops",
+      "Action": "EditData",
+      "Target": "Data/Crops",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_SementeAcai": {
+          "Seasons": [ "Spring", "Summer" ],
+          "DaysInPhase": [ 1, 2, 2, 2 ],
+          "RegrowDays": 3,
+          "HarvestItemId": "(O)Glenda.EcosDaAmazonia_Acai",
+          "HarvestMinStack": 2,
+          "HarvestMaxStack": 3,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Crops",
+          "SpriteIndex": 0
+        },
+        "Glenda.EcosDaAmazonia_SementeCupuacu": {
+          "Seasons": [ "Summer", "Fall" ],
+          "DaysInPhase": [ 2, 2, 2, 2 ],
+          "RegrowDays": 4,
+          "HarvestItemId": "(O)Glenda.EcosDaAmazonia_Cupuacu",
+          "HarvestMinStack": 1,
+          "HarvestMaxStack": 2,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Crops",
+          "SpriteIndex": 1
+        },
+        "Glenda.EcosDaAmazonia_SementeGuarana": {
+          "Seasons": [ "Spring", "Summer", "Fall" ],
+          "DaysInPhase": [ 1, 2, 2, 2 ],
+          "RegrowDays": 3,
+          "HarvestItemId": "(O)Glenda.EcosDaAmazonia_GuaranaSilvestre",
+          "HarvestMinStack": 2,
+          "HarvestMaxStack": 3,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Crops",
+          "SpriteIndex": 2
+        },
+        "Glenda.EcosDaAmazonia_SementeMandioca": {
+          "Seasons": [ "Spring", "Summer", "Fall" ],
+          "DaysInPhase": [ 1, 1, 2, 1 ],
+          "RegrowDays": -1,
+          "HarvestItemId": "(O)Glenda.EcosDaAmazonia_Mandioca",
+          "HarvestMinStack": 2,
+          "HarvestMaxStack": 4,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Crops",
+          "SpriteIndex": 3
+        }
+      }
+    }
+  ]
+}

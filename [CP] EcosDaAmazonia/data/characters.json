@@ -1,0 +1,183 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add 5 Amazonian NPCs (3 Romanceable + 2 Non-Romanceable)",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_Iara": {
+          "DisplayName": "Iara",
+          "BirthSeason": "Spring",
+          "BirthDay": 16,
+          "HomeRegion": "Other",
+          "Gender": "Female",
+          "Age": "Adult",
+          "Manner": "Polite",
+          "SocialAnxiety": "Outgoing",
+          "Optimism": "Positive",
+          "CanBeRomanced": true,
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+          "CanSocialize": true,
+          "CanReceiveGifts": true,
+          "CanGreetNearbyCharacters": true,
+          "IntroductionsQuest": false,
+          "ItemDeliveryQuests": true,
+          "PerfectionScore": false,
+          "SpouseWantsChildren": true,
+          "FriendsAndFamily": {
+            "Demetrius": "colega de pesquisa",
+            "Maru": "amiga cientista",
+            "Penny": "amiga de leitura",
+            "Glenda.EcosDaAmazonia_Jurema": "mentora"
+          },
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "Glenda.EcosDaAmazonia_CasaIara",
+              "Tile": { "X": 5, "Y": 6 },
+              "Direction": "down"
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Caua": {
+          "DisplayName": "Cauã",
+          "BirthSeason": "Summer",
+          "BirthDay": 11,
+          "HomeRegion": "Other",
+          "Gender": "Male",
+          "Age": "Adult",
+          "Manner": "Neutral",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Positive",
+          "CanBeRomanced": true,
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+          "CanSocialize": true,
+          "CanReceiveGifts": true,
+          "CanGreetNearbyCharacters": true,
+          "IntroductionsQuest": false,
+          "ItemDeliveryQuests": true,
+          "PerfectionScore": false,
+          "SpouseWantsChildren": true,
+          "FriendsAndFamily": {
+            "Linus": "amigo da mata",
+            "Abigail": "parceira de aventura",
+            "Sebastian": "amigo",
+            "Glenda.EcosDaAmazonia_Benedito": "tio barqueiro"
+          },
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "Glenda.EcosDaAmazonia_CasaCaua",
+              "Tile": { "X": 5, "Y": 6 },
+              "Direction": "down"
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Taina": {
+          "DisplayName": "Tainá",
+          "BirthSeason": "Fall",
+          "BirthDay": 7,
+          "HomeRegion": "Other",
+          "Gender": "Female",
+          "Age": "Adult",
+          "Manner": "Polite",
+          "SocialAnxiety": "Outgoing",
+          "Optimism": "Positive",
+          "CanBeRomanced": true,
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+          "CanSocialize": true,
+          "CanReceiveGifts": true,
+          "CanGreetNearbyCharacters": true,
+          "IntroductionsQuest": false,
+          "ItemDeliveryQuests": true,
+          "PerfectionScore": false,
+          "SpouseWantsChildren": true,
+          "FriendsAndFamily": {
+            "Leah": "amiga artista",
+            "Emily": "amiga de costura",
+            "Gus": "parceiro de cozinha",
+            "Robin": "amiga artesã"
+          },
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "Glenda.EcosDaAmazonia_CasaTaina",
+              "Tile": { "X": 5, "Y": 6 },
+              "Direction": "down"
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Benedito": {
+          "DisplayName": "Mestre Benedito",
+          "BirthSeason": "Winter",
+          "BirthDay": 9,
+          "HomeRegion": "Other",
+          "Gender": "Male",
+          "Age": "Adult",
+          "Manner": "Polite",
+          "SocialAnxiety": "Outgoing",
+          "Optimism": "Positive",
+          "CanBeRomanced": false,
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+          "CanSocialize": true,
+          "CanReceiveGifts": true,
+          "CanGreetNearbyCharacters": true,
+          "IntroductionsQuest": false,
+          "ItemDeliveryQuests": true,
+          "PerfectionScore": false,
+          "FriendsAndFamily": {
+            "Willy": "velho amigo pescador",
+            "George": "colega de histórias",
+            "Glenda.EcosDaAmazonia_Caua": "sobrinho"
+          },
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "Glenda.EcosDaAmazonia_CasaBenedito",
+              "Tile": { "X": 5, "Y": 6 },
+              "Direction": "down"
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Jurema": {
+          "DisplayName": "Dona Jurema",
+          "BirthSeason": "Spring",
+          "BirthDay": 24,
+          "HomeRegion": "Other",
+          "Gender": "Female",
+          "Age": "Adult",
+          "Manner": "Polite",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Positive",
+          "CanBeRomanced": false,
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+          "CanSocialize": true,
+          "CanReceiveGifts": true,
+          "CanGreetNearbyCharacters": true,
+          "IntroductionsQuest": false,
+          "ItemDeliveryQuests": true,
+          "PerfectionScore": false,
+          "FriendsAndFamily": {
+            "Evelyn": "amiga de jardinagem",
+            "Caroline": "amiga de chás",
+            "Wizard": "velho conhecido místico",
+            "Glenda.EcosDaAmazonia_Iara": "pupila"
+          },
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "Glenda.EcosDaAmazonia_CasaJurema",
+              "Tile": { "X": 5, "Y": 6 },
+              "Direction": "down"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

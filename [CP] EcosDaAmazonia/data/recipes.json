@@ -1,0 +1,15 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Amazonian Cooking Recipes",
+      "Action": "EditData",
+      "Target": "Data/CookingRecipes",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TigelaAcai": "Glenda.EcosDaAmazonia_Acai 2 Glenda.EcosDaAmazonia_GuaranaSilvestre 1/1 1/Glenda.EcosDaAmazonia_TigelaAcai/default/{{i18n:obj.tigela_acai.name}}",
+        "Glenda.EcosDaAmazonia_Tacaca": "Glenda.EcosDaAmazonia_Mandioca 2 720 1/1 1/Glenda.EcosDaAmazonia_Tacaca/f Glenda.EcosDaAmazonia_Taina 3/{{i18n:obj.tacaca.name}}",
+        "Glenda.EcosDaAmazonia_SucoCupuacu": "Glenda.EcosDaAmazonia_Cupuacu 2 245 1/1 1/Glenda.EcosDaAmazonia_SucoCupuacu/default/{{i18n:obj.suco_cupuacu.name}}",
+        "Glenda.EcosDaAmazonia_PeixeTucupi": "Glenda.EcosDaAmazonia_Tambaqui 1 Glenda.EcosDaAmazonia_Mandioca 2/1 1/Glenda.EcosDaAmazonia_PeixeTucupi/f Glenda.EcosDaAmazonia_Jurema 3/{{i18n:obj.peixe_tucupi.name}}"
+      }
+    }
+  ]
+}

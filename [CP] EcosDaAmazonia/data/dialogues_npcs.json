@@ -1,0 +1,52 @@
+{
+  "Changes": [
+    {
+      "LogName": "Load Base Dialogues for 5 Amazonian NPCs",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Glenda.EcosDaAmazonia_Iara",
+      "FromFile": "data/dialogues_{{LangFolder}}/Iara.json"
+    },
+    {
+      "LogName": "Load Cauã Dialogue",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Glenda.EcosDaAmazonia_Caua",
+      "FromFile": "data/dialogues_{{LangFolder}}/Caua.json"
+    },
+    {
+      "LogName": "Load Tainá Dialogue",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Glenda.EcosDaAmazonia_Taina",
+      "FromFile": "data/dialogues_{{LangFolder}}/Taina.json"
+    },
+    {
+      "LogName": "Load Mestre Benedito Dialogue",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Glenda.EcosDaAmazonia_Benedito",
+      "FromFile": "data/dialogues_{{LangFolder}}/Benedito.json"
+    },
+    {
+      "LogName": "Load Dona Jurema Dialogue",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Glenda.EcosDaAmazonia_Jurema",
+      "FromFile": "data/dialogues_{{LangFolder}}/Jurema.json"
+    },
+    {
+      "LogName": "Load Marriage Dialogues for 3 Romanceable NPCs",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/MarriageDialogueGlenda.EcosDaAmazonia_Iara",
+      "FromFile": "data/dialogues_{{LangFolder}}/MarriageIara.json"
+    },
+    {
+      "LogName": "Load Marriage Dialogue Cauã",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/MarriageDialogueGlenda.EcosDaAmazonia_Caua",
+      "FromFile": "data/dialogues_{{LangFolder}}/MarriageCaua.json"
+    },
+    {
+      "LogName": "Load Marriage Dialogue Tainá",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/MarriageDialogueGlenda.EcosDaAmazonia_Taina",
+      "FromFile": "data/dialogues_{{LangFolder}}/MarriageTaina.json"
+    }
+  ]
+}

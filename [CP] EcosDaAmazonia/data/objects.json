@@ -1,0 +1,410 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Ecos da Amazônia Custom Objects",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_QuitinaEsmeralda": {
+          "Name": "Glenda.EcosDaAmazonia_QuitinaEsmeralda",
+          "DisplayName": "{{i18n:obj.quitina.name}}",
+          "Description": "{{i18n:obj.quitina.desc}}",
+          "Type": "Basic",
+          "Category": -28,
+          "Price": 180,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 0,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_drop",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_SedaDaFloresta": {
+          "Name": "Glenda.EcosDaAmazonia_SedaDaFloresta",
+          "DisplayName": "{{i18n:obj.seda.name}}",
+          "Description": "{{i18n:obj.seda.desc}}",
+          "Type": "Basic",
+          "Category": -28,
+          "Price": 210,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 1,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_drop",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_BrasaFatua": {
+          "Name": "Glenda.EcosDaAmazonia_BrasaFatua",
+          "DisplayName": "{{i18n:obj.brasa.name}}",
+          "Description": "{{i18n:obj.brasa.desc}}",
+          "Type": "Basic",
+          "Category": -28,
+          "Price": 260,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 2,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_drop",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_EscamaIridescente": {
+          "Name": "Glenda.EcosDaAmazonia_EscamaIridescente",
+          "DisplayName": "{{i18n:obj.escama.name}}",
+          "Description": "{{i18n:obj.escama.desc}}",
+          "Type": "Basic",
+          "Category": -28,
+          "Price": 240,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 3,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_drop",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_OrvalhoDourado": {
+          "Name": "Glenda.EcosDaAmazonia_OrvalhoDourado",
+          "DisplayName": "{{i18n:obj.orvalho.name}}",
+          "Description": "{{i18n:obj.orvalho.desc}}",
+          "Type": "Basic",
+          "Category": -28,
+          "Price": 290,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 4,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_drop",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_VasoMarajoara": {
+          "Name": "Glenda.EcosDaAmazonia_VasoMarajoara",
+          "DisplayName": "{{i18n:obj.vaso.name}}",
+          "Description": "{{i18n:obj.vaso.desc}}",
+          "Type": "Arch",
+          "Category": 0,
+          "Price": 450,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 5,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_relic",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_MuiraquitaJade": {
+          "Name": "Glenda.EcosDaAmazonia_MuiraquitaJade",
+          "DisplayName": "{{i18n:obj.muiraquita.name}}",
+          "Description": "{{i18n:obj.muiraquita.desc}}",
+          "Type": "Arch",
+          "Category": 0,
+          "Price": 600,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 6,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_relic",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_MascaraTapajonica": {
+          "Name": "Glenda.EcosDaAmazonia_MascaraTapajonica",
+          "DisplayName": "{{i18n:obj.mascara.name}}",
+          "Description": "{{i18n:obj.mascara.desc}}",
+          "Type": "Arch",
+          "Category": 0,
+          "Price": 520,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 7,
+          "Edibility": -300,
+          "ContextTags": [
+            "ecos_amazonia_relic",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Tambaqui": {
+          "Name": "Glenda.EcosDaAmazonia_Tambaqui",
+          "DisplayName": "{{i18n:obj.tambaqui.name}}",
+          "Description": "{{i18n:obj.tambaqui.desc}}",
+          "Type": "Fish",
+          "Category": -4,
+          "Price": 160,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 8,
+          "Edibility": 20,
+          "ContextTags": [
+            "fish_river",
+            "ecos_amazonia_fish"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Tucunare": {
+          "Name": "Glenda.EcosDaAmazonia_Tucunare",
+          "DisplayName": "{{i18n:obj.tucunare.name}}",
+          "Description": "{{i18n:obj.tucunare.desc}}",
+          "Type": "Fish",
+          "Category": -4,
+          "Price": 190,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 9,
+          "Edibility": 22,
+          "ContextTags": [
+            "fish_river",
+            "ecos_amazonia_fish"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Pirarucu": {
+          "Name": "Glenda.EcosDaAmazonia_Pirarucu",
+          "DisplayName": "{{i18n:obj.pirarucu.name}}",
+          "Description": "{{i18n:obj.pirarucu.desc}}",
+          "Type": "Fish",
+          "Category": -4,
+          "Price": 420,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 10,
+          "Edibility": 35,
+          "ContextTags": [
+            "fish_river",
+            "ecos_amazonia_fish",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_PeixeBoiMistico": {
+          "Name": "Glenda.EcosDaAmazonia_PeixeBoiMistico",
+          "DisplayName": "{{i18n:obj.peixeboi.name}}",
+          "Description": "{{i18n:obj.peixeboi.desc}}",
+          "Type": "Fish",
+          "Category": -4,
+          "Price": 750,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 11,
+          "Edibility": -300,
+          "ContextTags": [
+            "fish_river",
+            "ecos_amazonia_fish",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Acai": {
+          "Name": "Glenda.EcosDaAmazonia_Acai",
+          "DisplayName": "{{i18n:obj.acai.name}}",
+          "Description": "{{i18n:obj.acai.desc}}",
+          "Type": "Basic",
+          "Category": -79,
+          "Price": 140,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 12,
+          "Edibility": 28,
+          "ContextTags": [
+            "ecos_amazonia_fruit",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Cupuacu": {
+          "Name": "Glenda.EcosDaAmazonia_Cupuacu",
+          "DisplayName": "{{i18n:obj.cupuacu.name}}",
+          "Description": "{{i18n:obj.cupuacu.desc}}",
+          "Type": "Basic",
+          "Category": -79,
+          "Price": 175,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 13,
+          "Edibility": 30,
+          "ContextTags": [
+            "ecos_amazonia_fruit",
+            "ecos_amazonia_museum"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_GuaranaSilvestre": {
+          "Name": "Glenda.EcosDaAmazonia_GuaranaSilvestre",
+          "DisplayName": "{{i18n:obj.guarana.name}}",
+          "Description": "{{i18n:obj.guarana.desc}}",
+          "Type": "Basic",
+          "Category": -79,
+          "Price": 155,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 14,
+          "Edibility": 36,
+          "ContextTags": [
+            "ecos_amazonia_fruit"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Mandioca": {
+          "Name": "Glenda.EcosDaAmazonia_Mandioca",
+          "DisplayName": "{{i18n:obj.mandioca.name}}",
+          "Description": "{{i18n:obj.mandioca.desc}}",
+          "Type": "Basic",
+          "Category": -75,
+          "Price": 95,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 15,
+          "Edibility": 18,
+          "ContextTags": [
+            "ecos_amazonia_crop"
+          ]
+        },
+        "Glenda.EcosDaAmazonia_SementeAcai": {
+          "Name": "Glenda.EcosDaAmazonia_SementeAcai",
+          "DisplayName": "{{i18n:obj.sem_acai.name}}",
+          "Description": "{{i18n:obj.sem_acai.desc}}",
+          "Type": "Seeds",
+          "Category": -74,
+          "Price": 80,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 16,
+          "Edibility": -300
+        },
+        "Glenda.EcosDaAmazonia_SementeCupuacu": {
+          "Name": "Glenda.EcosDaAmazonia_SementeCupuacu",
+          "DisplayName": "{{i18n:obj.sem_cupuacu.name}}",
+          "Description": "{{i18n:obj.sem_cupuacu.desc}}",
+          "Type": "Seeds",
+          "Category": -74,
+          "Price": 95,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 17,
+          "Edibility": -300
+        },
+        "Glenda.EcosDaAmazonia_SementeGuarana": {
+          "Name": "Glenda.EcosDaAmazonia_SementeGuarana",
+          "DisplayName": "{{i18n:obj.sem_guarana.name}}",
+          "Description": "{{i18n:obj.sem_guarana.desc}}",
+          "Type": "Seeds",
+          "Category": -74,
+          "Price": 85,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 18,
+          "Edibility": -300
+        },
+        "Glenda.EcosDaAmazonia_SementeMandioca": {
+          "Name": "Glenda.EcosDaAmazonia_SementeMandioca",
+          "DisplayName": "{{i18n:obj.sem_mandioca.name}}",
+          "Description": "{{i18n:obj.sem_mandioca.desc}}",
+          "Type": "Seeds",
+          "Category": -74,
+          "Price": 45,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 19,
+          "Edibility": -300
+        },
+        "Glenda.EcosDaAmazonia_TigelaAcai": {
+          "Name": "Glenda.EcosDaAmazonia_TigelaAcai",
+          "DisplayName": "{{i18n:obj.tigela_acai.name}}",
+          "Description": "{{i18n:obj.tigela_acai.desc}}",
+          "Type": "Cooking",
+          "Category": -7,
+          "Price": 280,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 20,
+          "Edibility": 75,
+          "Buffs": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_BuffAcai",
+              "Duration": 300,
+              "CustomAttributes": {
+                "Speed": 1,
+                "MaxStamina": 30
+              }
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_Tacaca": {
+          "Name": "Glenda.EcosDaAmazonia_Tacaca",
+          "DisplayName": "{{i18n:obj.tacaca.name}}",
+          "Description": "{{i18n:obj.tacaca.desc}}",
+          "Type": "Cooking",
+          "Category": -7,
+          "Price": 340,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 21,
+          "Edibility": 85,
+          "Buffs": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_BuffTacaca",
+              "Duration": 360,
+              "CustomAttributes": {
+                "LuckLevel": 2,
+                "Defense": 2
+              }
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_SucoCupuacu": {
+          "Name": "Glenda.EcosDaAmazonia_SucoCupuacu",
+          "DisplayName": "{{i18n:obj.suco_cupuacu.name}}",
+          "Description": "{{i18n:obj.suco_cupuacu.desc}}",
+          "Type": "Cooking",
+          "Category": -7,
+          "Price": 260,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 22,
+          "Edibility": 60,
+          "IsDrink": true,
+          "Buffs": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_BuffCupuacu",
+              "Duration": 300,
+              "CustomAttributes": {
+                "ForagingLevel": 2,
+                "Speed": 1
+              }
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_PeixeTucupi": {
+          "Name": "Glenda.EcosDaAmazonia_PeixeTucupi",
+          "DisplayName": "{{i18n:obj.peixe_tucupi.name}}",
+          "Description": "{{i18n:obj.peixe_tucupi.desc}}",
+          "Type": "Cooking",
+          "Category": -7,
+          "Price": 420,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 23,
+          "Edibility": 100,
+          "Buffs": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_BuffPeixeTucupi",
+              "Duration": 420,
+              "CustomAttributes": {
+                "FishingLevel": 2,
+                "CombatLevel": 2
+              }
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_ApitoBarqueiro": {
+          "Name": "Glenda.EcosDaAmazonia_ApitoBarqueiro",
+          "DisplayName": "{{i18n:obj.apito.name}}",
+          "Description": "{{i18n:obj.apito.desc}}",
+          "Type": "Basic",
+          "Category": 0,
+          "Price": 0,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 24,
+          "Edibility": -300,
+          "CanBeGivenAsGift": false,
+          "CanBeTrashed": false,
+          "ExcludeFromShippingCollection": true,
+          "ExcludeFromRandomSale": true
+        },
+        "Glenda.EcosDaAmazonia_GuaranaDourado": {
+          "Name": "Glenda.EcosDaAmazonia_GuaranaDourado",
+          "DisplayName": "{{i18n:obj.guarana_dourado.name}}",
+          "Description": "{{i18n:obj.guarana_dourado.desc}}",
+          "Type": "Basic",
+          "Category": 0,
+          "Price": 2500,
+          "Texture": "Mods/Glenda.EcosDaAmazonia/Objects",
+          "SpriteIndex": 25,
+          "Edibility": -300,
+          "CanBeGivenAsGift": false,
+          "CanBeTrashed": false,
+          "ExcludeFromShippingCollection": true,
+          "ExcludeFromRandomSale": true
+        }
+      }
+    }
+  ]
+}

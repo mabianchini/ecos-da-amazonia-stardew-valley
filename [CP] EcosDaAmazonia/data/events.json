@@ -1,0 +1,16 @@
+{
+  "Changes": [
+    {
+      "LogName": "Load Vila Igarapé Welcome & Vanilla Crossover Events",
+      "Action": "Load",
+      "Target": "Data/Events/Glenda.EcosDaAmazonia_VilaIgarape",
+      "FromFile": "data/events_{{LangFolder}}/VilaIgarape.json"
+    },
+    {
+      "LogName": "Load Casa da Memória Crossover Event (Iara + Demetrius)",
+      "Action": "Load",
+      "Target": "Data/Events/Glenda.EcosDaAmazonia_MiniMuseu",
+      "FromFile": "data/events_{{LangFolder}}/MiniMuseu.json"
+    }
+  ]
+}

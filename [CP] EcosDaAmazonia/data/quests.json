@@ -1,0 +1,65 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Amazonian Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_QuestQuitina": "{{i18n:quest.quitina}}",
+        "Glenda.EcosDaAmazonia_QuestBrasa": "{{i18n:quest.brasa}}",
+        "Glenda.EcosDaAmazonia_QuestSeda": "{{i18n:quest.seda}}",
+        "Glenda.EcosDaAmazonia_QuestOrvalho": "{{i18n:quest.orvalho}}",
+        "Glenda.EcosDaAmazonia_QuestEscama": "{{i18n:quest.escama}}"
+      }
+    },
+    {
+      "LogName": "Add Amazonian Special Orders",
+      "Action": "EditData",
+      "Target": "Data/SpecialOrders",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_OrderFloresta": {
+          "Name": "{{i18n:order.floresta.name}}",
+          "Requester": "Glenda.EcosDaAmazonia_Caua",
+          "Duration": "Week",
+          "Repeatable": "true",
+          "Text": "{{i18n:order.floresta.text}}",
+          "Objectives": [
+            {
+              "Type": "Collect",
+              "Text": "{{i18n:order.floresta.obj1}}",
+              "RequiredCount": "5",
+              "Data": {
+                "AcceptedContextTags": "ecos_amazonia_drop"
+              }
+            },
+            {
+              "Type": "Deliver",
+              "Text": "{{i18n:order.floresta.obj2}}",
+              "RequiredCount": "5",
+              "Data": {
+                "AcceptedContextTags": "ecos_amazonia_drop",
+                "TargetName": "Glenda.EcosDaAmazonia_Caua",
+                "Message": "{{i18n:order.floresta.msg}}"
+              }
+            }
+          ],
+          "Rewards": [
+            {
+              "Type": "Money",
+              "Data": {
+                "Amount": "2500"
+              }
+            },
+            {
+              "Type": "Friendship",
+              "Data": {
+                "TargetName": "Glenda.EcosDaAmazonia_Caua",
+                "Amount": "250"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

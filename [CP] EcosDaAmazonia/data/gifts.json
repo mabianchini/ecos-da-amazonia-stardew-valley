@@ -1,0 +1,16 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add NPC Gift Tastes for 5 Amazonian NPCs",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_Iara": "{{i18n:gift.iara}}",
+        "Glenda.EcosDaAmazonia_Caua": "{{i18n:gift.caua}}",
+        "Glenda.EcosDaAmazonia_Taina": "{{i18n:gift.taina}}",
+        "Glenda.EcosDaAmazonia_Benedito": "{{i18n:gift.benedito}}",
+        "Glenda.EcosDaAmazonia_Jurema": "{{i18n:gift.jurema}}"
+      }
+    }
+  ]
+}

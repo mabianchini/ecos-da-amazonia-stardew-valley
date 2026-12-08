@@ -1,0 +1,20 @@
+{
+  "Name": "Ecos da Amazônia",
+  "Author": "Glenda",
+  "Version": "1.0.0",
+  "Description": "Expansão amazônica para Stardew Valley com 5 novos NPCs (3 casáveis), Floresta da Samaúma com monstros e drops, interações com NPCs do vale, pesca/culinária típica e Mini Museu com a conquista do Guaraná Dourado — projetada para zero conflito.",
+  "UniqueID": "Glenda.EcosDaAmazonia",
+  "EntryDll": "EcosDaAmazonia.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [],
+  "Dependencies": [
+    {
+      "UniqueID": "Glenda.EcosDaAmazonia.CP",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    }
+  ]
+}

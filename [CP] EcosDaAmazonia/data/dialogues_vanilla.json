@@ -1,0 +1,101 @@
+{
+  "Changes": [
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Willy",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Willy",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.willy.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.willy.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Demetrius",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Demetrius",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.demetrius.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.demetrius.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Gus",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Gus",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.gus.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.gus.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Leah",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Leah",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.leah.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.leah.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Emily",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Emily",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.emily.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.emily.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Linus",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Linus",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.linus.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.linus.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Evelyn",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Evelyn",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.evelyn.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.evelyn.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Caroline",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Caroline",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.caroline.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.caroline.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Wizard",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Wizard",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.wizard.vila}}",
+        "Glenda.EcosDaAmazonia_TopicMuseuCompleto": "{{i18n:vanilla.wizard.museu}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Robin",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Robin",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.robin.vila}}"
+      }
+    },
+    {
+      "LogName": "Additive Vanilla NPC Reactions - Abigail",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Abigail",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_TopicVilaDescoberta": "{{i18n:vanilla.abigail.vila}}"
+      }
+    }
+  ]
+}

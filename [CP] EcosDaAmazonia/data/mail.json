@@ -1,0 +1,13 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Amazonian Mail Letters",
+      "Action": "EditData",
+      "Target": "Data/mail",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_MailBoasVindas": "{{i18n:mail.boasvindas}}",
+        "Glenda.EcosDaAmazonia_MailMuseuCompleto": "{{i18n:mail.museucompleto}}"
+      }
+    }
+  ]
+}

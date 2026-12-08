@@ -1,0 +1,13 @@
+{
+  "Name": "[CP] Ecos da Amazônia",
+  "Author": "Glenda",
+  "Version": "1.0.0",
+  "Description": "Conteúdo da expansão amazônica Ecos da Amazônia: mapas, tilesets, 5 NPCs, diálogos, interações com NPCs vanilla, monstros, itens, cultivos, peixes, receitas e missões (zero conflito).",
+  "UniqueID": "Glenda.EcosDaAmazonia.CP",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.0.0"
+  }
+}

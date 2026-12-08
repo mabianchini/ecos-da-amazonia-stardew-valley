@@ -1,0 +1,206 @@
+{
+  "Changes": [
+    {
+      "LogName": "Register Ecos da Amazônia Custom Locations",
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_VilaIgarape": {
+          "DisplayName": "{{i18n:loc.vila}}",
+          "DefaultArrivalTile": {
+            "X": 17,
+            "Y": 21
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_VilaIgarape",
+            "AlwaysActive": true
+          },
+          "CanPlantHere": false,
+          "MusicDefault": "tropical_island_day",
+          "FishAreas": {
+            "IgarapeVila": {
+              "DisplayName": "{{i18n:fisharea.vila}}",
+              "Position": {
+                "X": 0,
+                "Y": 22,
+                "Width": 36,
+                "Height": 6
+              }
+            }
+          },
+          "Fish": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishTambaquiVila",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Tambaqui",
+              "Chance": 0.45,
+              "Precedence": -10
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishTucunareVila",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Tucunare",
+              "Chance": 0.35,
+              "Precedence": -10
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishPirarucuVila",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Pirarucu",
+              "Chance": 0.14,
+              "MinFishingLevel": 2,
+              "Precedence": -15
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_MiniMuseu": {
+          "DisplayName": "{{i18n:loc.museu}}",
+          "DefaultArrivalTile": {
+            "X": 9,
+            "Y": 12
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_MiniMuseu",
+            "AlwaysActive": true
+          },
+          "CanPlantHere": false,
+          "MusicDefault": "libraryTheme"
+        },
+        "Glenda.EcosDaAmazonia_Floresta": {
+          "DisplayName": "{{i18n:loc.floresta}}",
+          "DefaultArrivalTile": {
+            "X": 21,
+            "Y": 33
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_Floresta",
+            "AlwaysActive": true
+          },
+          "CanPlantHere": false,
+          "MusicDefault": "woodsTheme",
+          "MinDailyForageSpawn": 3,
+          "MaxDailyForageSpawn": 7,
+          "MaxSpawnedForageAtOnce": 10,
+          "Forage": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_ForageAcai",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Acai",
+              "Chance": 0.35
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ForageCupuacu",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Cupuacu",
+              "Chance": 0.3
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ForageGuarana",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_GuaranaSilvestre",
+              "Chance": 0.25
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ForageMandioca",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Mandioca",
+              "Chance": 0.2
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ForageVaso",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_VasoMarajoara",
+              "Chance": 0.06
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ForageMascara",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_MascaraTapajonica",
+              "Chance": 0.05
+            }
+          ],
+          "FishAreas": {
+            "IgarapeFloresta": {
+              "DisplayName": "{{i18n:fisharea.floresta}}",
+              "Position": {
+                "X": 24,
+                "Y": 4,
+                "Width": 15,
+                "Height": 26
+              }
+            }
+          },
+          "Fish": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishTambaqui",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Tambaqui",
+              "Chance": 0.35,
+              "Precedence": -10
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishTucunare",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Tucunare",
+              "Chance": 0.35,
+              "Precedence": -10
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishPirarucu",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Pirarucu",
+              "Chance": 0.22,
+              "MinFishingLevel": 1,
+              "Precedence": -15
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_FishPeixeBoi",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_PeixeBoiMistico",
+              "Chance": 0.12,
+              "MinFishingLevel": 3,
+              "Precedence": -20
+            }
+          ]
+        },
+        "Glenda.EcosDaAmazonia_CasaIara": {
+          "DisplayName": "{{i18n:loc.casa_iara}}",
+          "DefaultArrivalTile": {
+            "X": 6,
+            "Y": 10
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_CasaIara"
+          }
+        },
+        "Glenda.EcosDaAmazonia_CasaCaua": {
+          "DisplayName": "{{i18n:loc.casa_caua}}",
+          "DefaultArrivalTile": {
+            "X": 6,
+            "Y": 10
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_CasaCaua"
+          }
+        },
+        "Glenda.EcosDaAmazonia_CasaTaina": {
+          "DisplayName": "{{i18n:loc.casa_taina}}",
+          "DefaultArrivalTile": {
+            "X": 6,
+            "Y": 10
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_CasaTaina"
+          }
+        },
+        "Glenda.EcosDaAmazonia_CasaBenedito": {
+          "DisplayName": "{{i18n:loc.casa_benedito}}",
+          "DefaultArrivalTile": {
+            "X": 6,
+            "Y": 10
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_CasaBenedito"
+          }
+        },
+        "Glenda.EcosDaAmazonia_CasaJurema": {
+          "DisplayName": "{{i18n:loc.casa_jurema}}",
+          "DefaultArrivalTile": {
+            "X": 6,
+            "Y": 10
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/Glenda.EcosDaAmazonia_CasaJurema"
+          }
+        }
+      }
+    }
+  ]
+}

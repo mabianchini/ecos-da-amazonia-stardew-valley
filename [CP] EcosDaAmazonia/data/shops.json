@@ -1,0 +1,76 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Barraquinha da Tainá Shop",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "Entries": {
+        "Glenda.EcosDaAmazonia_ShopTaina": {
+          "Currency": 0,
+          "Owners": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_OwnerTaina",
+              "Name": "Glenda.EcosDaAmazonia_Taina",
+              "Portrait": "Portraits/Glenda.EcosDaAmazonia_Taina",
+              "Dialogues": [
+                {
+                  "Id": "Default",
+                  "Dialogue": "{{i18n:shop.taina.greeting}}"
+                }
+              ]
+            }
+          ],
+          "SalableItemTags": [
+            "ecos_amazonia_drop",
+            "ecos_amazonia_relic",
+            "ecos_amazonia_fish",
+            "ecos_amazonia_fruit",
+            "ecos_amazonia_crop"
+          ],
+          "Items": [
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopSementeAcai",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_SementeAcai",
+              "Price": 80
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopSementeCupuacu",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_SementeCupuacu",
+              "Price": 95
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopSementeGuarana",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_SementeGuarana",
+              "Price": 85
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopSementeMandioca",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_SementeMandioca",
+              "Price": 45
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopTigelaAcai",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_TigelaAcai",
+              "Price": 360
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopSucoCupuacu",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_SucoCupuacu",
+              "Price": 320
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopTacaca",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_Tacaca",
+              "Price": 440
+            },
+            {
+              "Id": "Glenda.EcosDaAmazonia_ShopPeixeTucupi",
+              "ItemId": "(O)Glenda.EcosDaAmazonia_PeixeTucupi",
+              "Price": 520
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

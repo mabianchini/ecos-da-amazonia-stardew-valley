@@ -1,0 +1,117 @@
+[center][size=6][b][color=#2e8b57]🌿 Ecos da Amazônia — Expansão Amazônica para Stardew Valley 🌿[/color][/b][/size]
+[size=3][i]Uma expansão completa inspirada na Amazônia brasileira para Stardew Valley 1.6+, projetada do zero com arquitetura [b]100% Zero Conflito[/b] — compatível com Stardew Valley Expanded, Ridgeside Village, East Scarp e qualquer mod de decoração ou recolor![/i][/size]
+
+[b]Versão:[/b] 1.0.0 | [b]Stardew Valley:[/b] 1.6+ | [b]SMAPI:[/b] 4.0.0+ | [b]Idioma:[/b] PT-BR (suporte i18n)[/center]
+
+[line]
+
+[size=5][b][color=#2e8b57]📖 SOBRE ESTE MOD[/color][/b][/size]
+
+[b]Ecos da Amazônia[/b] leva o fazendeiro para além da Vila Pelicanos, atravessando as águas do igarapé na canoa do [b]Mestre Benedito[/b] até a acolhedora [b]Vila Igarapé[/b] e a misteriosa [b]Floresta da Samaúma[/b].
+
+Inspirada na cultura ribeirinha, na culinária do Norte do Brasil, na cerâmica marajoara/tapajônica e no folclore da mata, esta expansão foi criada para se integrar naturalmente ao Stardew Valley — trazendo [b]5 novos NPCs (3 casáveis)[/b], [b]interações com 11 NPCs originais do vale[/b], [b]combate contra monstros amazônicos com drops valiosos[/b], [b]pesca e cultivos típicos[/b] e o [b]Mini Museu (Casa da Memória)[/b], cuja coleção completa desperta o lendário [b]Guaraná Dourado[/b]!
+
+[line]
+
+[size=5][b][color=#2e8b57]✨ PRINCIPAIS RECURSOS[/color][/b][/size]
+[list]
+[*][b]5 Novos NPCs Completos:[/b] [b]Iara[/b], [b]Cauã[/b] e [b]Tainá[/b] (casáveis) + [b]Mestre Benedito[/b] e [b]Dona Jurema[/b] (não-casáveis), com retratos (6 expressões), sprites animados, agendas, gostos de presentes, diálogos de amizade e de casamento em PT-BR.
+[*][b]Interações com NPCs do Stardew Valley:[/b] 11 moradores originais ([i]Willy, Demetrius, Gus, Leah, Emily, Linus, Evelyn, Caroline, Feiticeiro, Robin e Abigail[/i]) reagem aos novos moradores e às suas conquistas, além de eventos crossover com Willy, Demetrius, Gus e Leah.
+[*][b]8 Novos Mapas Exclusivos:[/b] Vila Igarapé, Casa da Memória (Mini Museu), Floresta da Samaúma e 5 palafitas residenciais com tileset amazônico 100% próprio.
+[*][b]Floresta da Samaúma com 5 Monstros e Drops:[/b] monstros com respawn diário gerenciado via SMAPI C#, dropando itens para venda, missões e doação ao Mini Museu + chance de relíquias raras.
+[*][b]Mini Museu (Casa da Memória) & Guaraná Dourado:[/b] menu interativo para doar 12 peças amazônicas, vitrines visuais em tempo real, conquista permanente [b]"Guardião da Amazônia"[/b] e o [b]Guaraná Dourado[/b] (+34 de Energia Máxima permanente + buff Bênção da Samaúma).
+[*][b]Pesca, Cultivos, Culinária e Loja Local:[/b] 4 peixes amazônicos, 4 cultivos com sementes na [b]Barraquinha da Tainá[/b], 4 receitas culinárias, 5 missões de entrega e 1 Pedido Especial repetível.
+[*][b]Viagem Zero Conflito:[/b] use o [b]Apito do Barqueiro[/b] (recebido na carta de boas-vindas) ou a tecla [b]F7[/b] (configurável no GMCM) — sem editar nenhum mapa original!
+[/list]
+
+[line]
+
+[size=5][b][color=#2e8b57]👥 CONHEÇA OS NOVOS MORADORES[/color][/b][/size]
+
+[b]💍 Casáveis:[/b]
+[list]
+[*][b]Iara[/b] — Bióloga botânica e curadora da Casa da Memória. Troca pesquisas com Demetrius e Maru.
+[*][b]Cauã[/b] — Guia da Floresta da Samaúma. Amigo de Linus, Abigail, Sebastian e respeitado por Marlon.
+[*][b]Tainá[/b] — Ceramista marajoara e cozinheira da Barraquinha da Vila. Troca técnicas e sabores com Leah, Emily, Robin e Gus.
+[/list]
+
+[b]🛶 Não-Casáveis:[/b]
+[list]
+[*][b]Mestre Benedito[/b] — Barqueiro veterano e velho amigo do Willy. Responsável pela travessia de canoa.
+[*][b]Dona Jurema[/b] — Erveira sábia da comunidade. Troca chás, mudas e saberes com Evelyn, Caroline e o Feiticeiro.
+[/list]
+
+[line]
+
+[size=5][b][color=#2e8b57]🌳 CONTEÚDO DETALHADO (SPOILERS)[/color][/b][/size]
+
+[spoiler][b]🐾 5 Monstros da Floresta da Samaúma & Drops:[/b]
+[list]
+[*][b]Besouro-Hércules da Mata[/b] → Quitina Esmeralda (180g)
+[*][b]Aranha-Caranguejeira da Névoa[/b] → Seda da Floresta (210g)
+[*][b]Espírito do Boitatá[/b] → Brasa-Fátua (260g)
+[*][b]Piranha-Sombria do Igapó[/b] → Escama Iridescente (240g)
+[*][b]Sapo-Flecha Encantado[/b] → Orvalho Dourado (290g)
+[/list]
+[i]Chance de Relíquias Raras:[/i] Vaso Marajoara, Muiraquitã de Jade e Máscara Tapajônica.
+
+[b]🐟 Peixes, Cultivos e Receitas:[/b]
+[list]
+[*][b]Peixes:[/b] Tambaqui, Tucunaré, Pirarucu, Peixe-Boi Místico.
+[*][b]Cultivos/Frutos:[/b] Açaí, Cupuaçu, Guaraná Silvestre, Mandioca.
+[*][b]Receitas:[/b] Tigela de Açaí, Tacacá Fumegante, Suco de Cupuaçu, Peixe no Tucupi.
+[/list]
+
+[b]🏛️ Coleção da Casa da Memória (12 peças → Guaraná Dourado):[/b]
+5 drops de monstros + 3 relíquias amazônicas + Pirarucu + Peixe-Boi Místico + Açaí + Cupuaçu.
+Completar 12/12 desbloqueia a conquista [b]Guardião da Amazônia[/b] e entrega o [b]Guaraná Dourado[/b] (+34 Energia Máxima permanente + Bênção da Samaúma).[/spoiler]
+
+[line]
+
+[size=5][b][color=#2e8b57]📦 REQUISITOS E INSTALAÇÃO[/color][/b][/size]
+
+[b]Requisitos Obrigatórios:[/b]
+[list]
+[*][b]SMAPI[/b] 4.0.0+
+[*][b]Content Patcher[/b] 2.0.0+
+[/list]
+[b]Opcional (Recomendado):[/b] [b]Generic Mod Config Menu (GMCM)[/b]
+
+[b]Como Instalar:[/b]
+[list=1]
+[*]Instale o SMAPI e o Content Patcher atualizados.
+[*]Extraia o arquivo ZIP do mod [b]Ecos da Amazônia[/b].
+[*]Copie as pastas [b]EcosDaAmazonia[/b] e [b][CP] EcosDaAmazonia[/b] para dentro da pasta [i]Stardew Valley/Mods[/i].
+[*]Abra o jogo pelo SMAPI, cheque a caixa de correio para pegar o [b]Apito do Barqueiro[/b] (ou aperte [b]F7[/b]) e boa viagem!
+[/list]
+
+[color=#b22222][b]⚠️ Ao atualizar:[/b] apague completamente as pastas antigas do mod antes de copiar a nova versão.[/color]
+
+[line]
+
+[size=5][b][color=#2e8b57]✅ COMPATIBILIDADE (ZERO CONFLITO)[/color][/b][/size]
+[list]
+[*][b]Stardew Valley Expanded (SVE):[/b] ✅ 100% compatível.
+[*][b]Ridgeside Village (RSV) / East Scarp:[/b] ✅ 100% compatível.
+[*][b]Mods de Recolor, Mobília e Decoração:[/b] ✅ 100% compatível (zero [i]EditMap[/i] vanilla e zero [i]EditImage[/i] vanilla).
+[*][b]Saves Existentes:[/b] ✅ Seguro para instalar em saves já iniciados.
+[/list]
+
+[line]
+
+[size=5][b][color=#2e8b57]❓ PERGUNTAS FREQUENTES (FAQ)[/color][/b][/size]
+
+[b]P: Como chego na Vila Igarapé?[/b]
+R: Use o [b]Apito do Barqueiro[/b] recebido na carta do Mestre Benedito ou aperte [b]F7[/b] (configurável no GMCM).
+
+[b]P: Preciso criar um save novo?[/b]
+R: Não! Funciona perfeitamente em saves existentes.
+
+[b]P: Quais comandos de console existem para teste?[/b]
+R: [i]ecos_status[/i], [i]ecos_warp vila[/i], [i]ecos_warp museu[/i], [i]ecos_warp floresta[/i], [i]ecos_give_whistle[/i] e [i]ecos_respawn_monsters[/i].
+
+[line]
+
+[size=5][b][color=#2e8b57]📝 CHANGELOG & PERMISSÕES[/color][/b][/size]
+[b]v1.0.0:[/b] Lançamento inicial para Stardew Valley 1.6+.
+[b]Créditos:[/b] Criado por Glenda usando SMAPI e Content Patcher. Traduções via [i]i18n[/i] são bem-vindas com os devidos créditos; reenvio do mod em outros sites não é permitido sem autorização.
